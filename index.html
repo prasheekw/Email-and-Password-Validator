@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Email & Password Validator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2>Email & Password Validator</h2>
+
+      <form id="form">
+        <!-- Email -->
+        <div class="input-group">
+          <label>Email</label>
+          <input
+            autocomplete="off"
+            type="text"
+            id="email"
+            placeholder="Enter email"
+          />
+          <p class="error" id="email-error"></p>
+        </div>
+
+        <!-- Password -->
+        <div class="input-group">
+          <label>Password</label>
+          <input
+            autocomplete="off"
+            type="password"
+            id="password"
+            placeholder="Enter password"
+          />
+          <p class="error" id="password-error"></p>
+        </div>
+
+        <button type="submit" id="btn">Validate</button>
+      </form>
+    </div>
+
+    <script src="NewJS.js"></script>
+  </body>
+</html>
